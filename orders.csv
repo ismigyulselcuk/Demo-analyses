@@ -1,0 +1,1501 @@
+order_id,order_date,customer_id,product_name,category,quantity,unit_price,unit_cogs,shipping_cost,marketing_channel,status
+ORD-000001,2026-12-03,CUST-0001,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000002,2026-10-24,CUST-0002,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000003,2026-05-13,CUST-0003,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000004,2026-02-10,CUST-0004,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000005,2026-03-11,CUST-0005,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000006,2026-12-12,CUST-0006,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000007,2026-07-26,CUST-0007,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000008,2026-10-29,CUST-0008,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000009,2026-08-02,CUST-0009,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000010,2026-06-05,CUST-0010,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000011,2026-06-13,CUST-0011,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000012,2026-08-21,CUST-0012,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000013,2026-10-25,CUST-0013,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Returned
+ORD-000014,2026-09-23,CUST-0014,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000015,2025-12-31,CUST-0015,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000016,2026-08-12,CUST-0016,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000017,2026-01-22,CUST-0017,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Meta Ads,Delivered
+ORD-000018,2026-11-17,CUST-0018,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000019,2026-07-31,CUST-0019,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000020,2026-07-07,CUST-0020,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000021,2026-01-20,CUST-0021,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Returned
+ORD-000022,2026-03-03,CUST-0022,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000023,2026-02-20,CUST-0023,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000024,2026-03-30,CUST-0024,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Organic,Delivered
+ORD-000025,2026-09-28,CUST-0025,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Returned
+ORD-000026,2026-11-13,CUST-0026,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000027,2026-08-09,CUST-0027,Phone case,Accessories,3,19.9,6.97,4.0,Organic,Delivered
+ORD-000028,2026-10-18,CUST-0028,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000029,2026-01-21,CUST-0029,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000030,2026-12-14,CUST-0030,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Returned
+ORD-000031,2026-04-03,CUST-0031,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000032,2026-01-29,CUST-0032,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000033,2026-09-28,CUST-0033,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000034,2026-03-19,CUST-0034,Fitness band,Fitness,2,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000035,2026-10-19,CUST-0035,Phone case,Accessories,2,19.9,6.97,4.0,Organic,Delivered
+ORD-000036,2026-07-11,CUST-0036,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000037,2026-11-05,CUST-0037,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000038,2026-03-18,CUST-0038,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000039,2026-03-09,CUST-0039,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000040,2026-08-29,CUST-0040,Fast charger,Electronics,2,29.9,11.96,4.0,Organic,Delivered
+ORD-000041,2026-07-09,CUST-0041,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000042,2026-03-26,CUST-0042,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000043,2026-12-05,CUST-0043,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000044,2026-11-09,CUST-0044,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000045,2026-11-29,CUST-0045,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000046,2026-01-07,CUST-0046,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000047,2026-02-26,CUST-0047,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000048,2026-05-21,CUST-0048,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000049,2026-05-13,CUST-0049,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000050,2026-01-15,CUST-0050,Premium cookware set,Home,3,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000051,2026-06-25,CUST-0051,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000052,2026-03-16,CUST-0052,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000053,2026-08-10,CUST-0053,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000054,2026-03-09,CUST-0054,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000055,2026-12-08,CUST-0055,Weekly planner,Stationery,2,14.9,4.47,3.5,Organic,Delivered
+ORD-000056,2026-09-21,CUST-0056,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-000057,2026-11-15,CUST-0057,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-000058,2026-04-27,CUST-0058,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000059,2026-03-06,CUST-0059,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000060,2026-08-26,CUST-0060,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Returned
+ORD-000061,2026-07-08,CUST-0061,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000062,2026-03-19,CUST-0062,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-000063,2026-09-11,CUST-0063,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000064,2026-05-23,CUST-0064,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000065,2026-02-14,CUST-0065,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000066,2026-03-01,CUST-0066,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000067,2026-07-08,CUST-0067,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000068,2026-07-15,CUST-0068,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Returned
+ORD-000069,2026-12-11,CUST-0069,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000070,2026-11-08,CUST-0070,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Google Ads,Delivered
+ORD-000071,2026-06-20,CUST-0071,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Returned
+ORD-000072,2026-09-26,CUST-0072,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000073,2026-01-15,CUST-0073,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000074,2026-01-10,CUST-0074,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Returned
+ORD-000075,2026-10-22,CUST-0075,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Returned
+ORD-000076,2026-08-30,CUST-0076,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000077,2026-08-02,CUST-0077,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000078,2026-11-19,CUST-0078,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000079,2026-12-14,CUST-0079,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000080,2026-09-24,CUST-0080,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Google Ads,Delivered
+ORD-000081,2026-12-11,CUST-0081,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000082,2026-09-30,CUST-0082,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000083,2026-10-01,CUST-0083,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Returned
+ORD-000084,2026-11-25,CUST-0084,Desk lamp,Home,2,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000085,2026-10-24,CUST-0085,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000086,2026-02-01,CUST-0086,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000087,2026-09-23,CUST-0087,Travel organizer,Accessories,3,49.9,22.45,11.0,Organic,Delivered
+ORD-000088,2026-12-03,CUST-0088,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000089,2026-05-19,CUST-0089,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000090,2026-08-01,CUST-0090,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000091,2026-11-26,CUST-0091,Desk lamp,Home,2,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000092,2026-04-24,CUST-0092,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000093,2026-08-23,CUST-0093,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Returned
+ORD-000094,2026-11-10,CUST-0094,Desk lamp,Home,2,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000095,2026-05-25,CUST-0095,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-000096,2026-12-01,CUST-0096,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000097,2026-08-02,CUST-0097,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000098,2026-07-08,CUST-0098,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000099,2026-02-23,CUST-0099,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000100,2026-03-24,CUST-0100,Everyday backpack,Accessories,2,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000101,2026-01-06,CUST-0101,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000102,2026-06-29,CUST-0102,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000103,2026-07-15,CUST-0103,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000104,2025-12-24,CUST-0104,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000105,2026-06-04,CUST-0105,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000106,2026-07-14,CUST-0106,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-000107,2026-08-30,CUST-0107,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000108,2026-04-21,CUST-0108,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000109,2026-09-20,CUST-0109,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000110,2026-02-01,CUST-0110,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000111,2026-01-05,CUST-0111,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-000112,2026-11-22,CUST-0112,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000113,2026-11-08,CUST-0113,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000114,2025-12-24,CUST-0114,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000115,2025-12-28,CUST-0115,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000116,2026-10-22,CUST-0116,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000117,2025-12-24,CUST-0117,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000118,2026-10-14,CUST-0118,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000119,2026-03-04,CUST-0119,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000120,2026-02-05,CUST-0120,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000121,2026-03-10,CUST-0121,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000122,2026-04-29,CUST-0122,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-000123,2026-03-24,CUST-0123,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000124,2026-07-22,CUST-0124,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Returned
+ORD-000125,2026-11-04,CUST-0125,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000126,2025-12-19,CUST-0126,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000127,2026-04-21,CUST-0127,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000128,2026-02-19,CUST-0128,Everyday backpack,Accessories,2,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000129,2026-02-24,CUST-0129,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000130,2026-05-30,CUST-0130,Desk lamp,Home,2,44.9,17.96,6.0,Organic,Delivered
+ORD-000131,2026-03-11,CUST-0131,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000132,2026-07-29,CUST-0132,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000133,2026-01-02,CUST-0133,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000134,2026-10-11,CUST-0134,Skincare set,Beauty,3,64.9,22.72,5.5,Google Ads,Delivered
+ORD-000135,2026-02-15,CUST-0135,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000136,2026-10-07,CUST-0136,Fast charger,Electronics,2,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000137,2026-07-01,CUST-0137,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000138,2026-06-04,CUST-0138,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Returned
+ORD-000139,2026-11-04,CUST-0139,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000140,2026-06-19,CUST-0140,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000141,2026-11-25,CUST-0141,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000142,2026-12-05,CUST-0142,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000143,2026-10-18,CUST-0143,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000144,2026-06-10,CUST-0144,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000145,2026-10-18,CUST-0145,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000146,2026-02-22,CUST-0146,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000147,2026-06-06,CUST-0147,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000148,2025-12-27,CUST-0148,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000149,2026-07-14,CUST-0149,Mechanical keyboard,Electronics,2,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000150,2026-03-01,CUST-0150,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000151,2026-06-09,CUST-0151,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000152,2026-05-14,CUST-0152,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000153,2026-01-24,CUST-0153,Fitness band,Fitness,2,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000154,2026-09-16,CUST-0154,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000155,2026-03-15,CUST-0155,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000156,2026-02-15,CUST-0156,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000157,2026-11-01,CUST-0157,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000158,2026-02-27,CUST-0158,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000159,2026-07-02,CUST-0159,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000160,2026-06-24,CUST-0160,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000161,2026-03-06,CUST-0161,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Returned
+ORD-000162,2026-05-21,CUST-0162,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000163,2026-01-19,CUST-0163,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000164,2026-07-18,CUST-0164,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000165,2026-02-21,CUST-0165,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000166,2026-03-09,CUST-0166,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000167,2026-08-09,CUST-0167,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000168,2026-03-16,CUST-0168,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000169,2026-04-12,CUST-0169,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000170,2026-02-13,CUST-0170,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000171,2026-08-21,CUST-0171,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000172,2026-10-12,CUST-0172,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000173,2025-12-23,CUST-0173,Weekly planner,Stationery,2,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000174,2026-10-24,CUST-0174,Wireless mouse,Electronics,2,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000175,2026-05-04,CUST-0175,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-000176,2026-04-15,CUST-0176,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Returned
+ORD-000177,2026-02-23,CUST-0177,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000178,2026-03-02,CUST-0178,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000179,2026-03-05,CUST-0179,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000180,2026-08-22,CUST-0180,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Returned
+ORD-000181,2026-07-16,CUST-0181,Sleep mask,Wellness,2,12.9,3.87,3.5,Organic,Delivered
+ORD-000182,2026-02-01,CUST-0182,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000183,2026-08-31,CUST-0183,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000184,2026-08-15,CUST-0184,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000185,2026-04-29,CUST-0185,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000186,2026-07-21,CUST-0186,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000187,2025-12-29,CUST-0187,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000188,2026-02-17,CUST-0188,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000189,2026-03-12,CUST-0189,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000190,2026-10-04,CUST-0190,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000191,2026-02-27,CUST-0191,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000192,2026-07-13,CUST-0192,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-000193,2026-04-07,CUST-0193,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000194,2026-07-03,CUST-0194,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000195,2026-01-04,CUST-0195,Travel organizer,Accessories,2,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000196,2026-01-05,CUST-0196,Fitness band,Fitness,2,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000197,2026-09-17,CUST-0197,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Returned
+ORD-000198,2026-09-14,CUST-0198,Sleep mask,Wellness,3,12.9,3.87,3.5,Google Ads,Returned
+ORD-000199,2026-10-30,CUST-0199,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000200,2026-10-23,CUST-0200,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000201,2026-07-21,CUST-0201,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000202,2026-11-27,CUST-0202,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000203,2026-05-23,CUST-0203,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Organic,Delivered
+ORD-000204,2026-03-13,CUST-0204,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000205,2026-01-31,CUST-0205,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000206,2026-09-02,CUST-0206,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000207,2025-12-23,CUST-0207,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000208,2026-08-15,CUST-0208,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Returned
+ORD-000209,2026-05-21,CUST-0209,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000210,2026-04-23,CUST-0210,Sleep mask,Wellness,2,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000211,2026-07-19,CUST-0211,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000212,2026-04-18,CUST-0212,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000213,2026-02-12,CUST-0213,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000214,2026-07-27,CUST-0214,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000215,2026-03-31,CUST-0215,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000216,2026-02-18,CUST-0216,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000217,2026-05-01,CUST-0217,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-000218,2026-03-12,CUST-0218,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Returned
+ORD-000219,2025-12-23,CUST-0219,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-000220,2026-05-19,CUST-0220,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-000221,2026-06-03,CUST-0221,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Returned
+ORD-000222,2026-09-29,CUST-0222,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000223,2026-02-16,CUST-0223,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000224,2026-10-25,CUST-0224,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-000225,2026-05-20,CUST-0225,Wireless mouse,Electronics,2,34.9,13.96,4.5,Organic,Delivered
+ORD-000226,2026-08-02,CUST-0226,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000227,2026-06-30,CUST-0227,Fast charger,Electronics,2,29.9,11.96,4.0,Organic,Delivered
+ORD-000228,2026-07-06,CUST-0228,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000229,2026-03-13,CUST-0229,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000230,2026-07-21,CUST-0230,Fast charger,Electronics,3,29.9,11.96,4.0,Google Ads,Returned
+ORD-000231,2026-10-26,CUST-0231,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000232,2026-09-21,CUST-0232,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000233,2026-11-17,CUST-0233,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000234,2026-03-19,CUST-0234,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000235,2026-09-17,CUST-0235,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000236,2026-08-14,CUST-0236,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000237,2026-01-23,CUST-0237,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000238,2026-04-21,CUST-0238,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000239,2026-05-03,CUST-0239,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Returned
+ORD-000240,2026-05-12,CUST-0240,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000241,2026-06-02,CUST-0241,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000242,2026-06-15,CUST-0242,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000243,2026-01-12,CUST-0243,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000244,2026-11-20,CUST-0244,Skincare set,Beauty,2,64.9,22.72,5.5,Google Ads,Delivered
+ORD-000245,2026-07-22,CUST-0245,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000246,2026-08-25,CUST-0246,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000247,2026-01-12,CUST-0247,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000248,2026-01-28,CUST-0248,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000249,2026-02-22,CUST-0249,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000250,2026-07-01,CUST-0250,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000251,2026-03-14,CUST-0251,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000252,2026-07-29,CUST-0252,Phone case,Accessories,2,19.9,6.97,4.0,Meta Ads,Returned
+ORD-000253,2026-04-13,CUST-0253,Yoga mat,Fitness,2,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000254,2026-10-18,CUST-0254,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-000255,2026-08-22,CUST-0255,Wireless mouse,Electronics,2,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000256,2026-03-05,CUST-0256,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Organic,Delivered
+ORD-000257,2026-03-16,CUST-0257,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000258,2026-08-03,CUST-0258,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-000259,2026-10-21,CUST-0259,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000260,2026-03-03,CUST-0260,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000261,2026-01-24,CUST-0261,Fast charger,Electronics,2,29.9,11.96,4.0,Organic,Delivered
+ORD-000262,2026-05-20,CUST-0262,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000263,2026-04-07,CUST-0263,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000264,2026-05-31,CUST-0264,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000265,2026-03-14,CUST-0265,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000266,2026-05-17,CUST-0266,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000267,2026-07-25,CUST-0267,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000268,2026-08-17,CUST-0268,Everyday backpack,Accessories,2,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000269,2026-03-12,CUST-0269,Mechanical keyboard,Electronics,2,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000270,2026-07-27,CUST-0270,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000271,2026-04-27,CUST-0271,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-000272,2026-12-05,CUST-0272,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000273,2026-03-01,CUST-0273,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Organic,Delivered
+ORD-000274,2026-02-18,CUST-0274,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000275,2026-10-01,CUST-0275,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000276,2026-10-02,CUST-0276,Wireless earbuds,Electronics,3,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000277,2026-10-20,CUST-0277,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000278,2026-08-16,CUST-0278,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000279,2026-10-12,CUST-0279,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000280,2026-04-16,CUST-0280,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000281,2026-04-28,CUST-0281,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-000282,2026-01-12,CUST-0282,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000283,2026-11-14,CUST-0283,Fitness band,Fitness,3,49.9,22.46,5.5,Organic,Delivered
+ORD-000284,2026-10-21,CUST-0284,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000285,2026-11-04,CUST-0285,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000286,2026-01-30,CUST-0286,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000287,2026-02-13,CUST-0287,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000288,2026-10-26,CUST-0288,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000289,2026-03-08,CUST-0289,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000290,2026-08-21,CUST-0290,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-000291,2026-10-28,CUST-0291,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000292,2026-09-28,CUST-0292,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000293,2026-11-02,CUST-0293,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000294,2026-10-10,CUST-0294,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000295,2026-06-30,CUST-0295,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000296,2026-05-13,CUST-0296,Skincare set,Beauty,2,64.9,22.72,5.5,Google Ads,Delivered
+ORD-000297,2026-02-11,CUST-0297,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000298,2026-09-27,CUST-0298,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000299,2026-03-06,CUST-0299,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000300,2026-05-10,CUST-0300,Weekly planner,Stationery,2,14.9,4.47,3.5,Organic,Returned
+ORD-000301,2026-02-04,CUST-0301,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000302,2026-01-13,CUST-0302,Fast charger,Electronics,2,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000303,2025-12-21,CUST-0303,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000304,2026-09-14,CUST-0304,Desk lamp,Home,2,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000305,2026-10-04,CUST-0305,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000306,2026-03-19,CUST-0306,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000307,2026-06-09,CUST-0307,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Returned
+ORD-000308,2026-02-13,CUST-0308,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000309,2026-02-02,CUST-0309,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000310,2026-05-12,CUST-0310,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000311,2026-03-28,CUST-0311,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000312,2026-01-02,CUST-0312,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000313,2026-08-25,CUST-0313,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000314,2026-07-14,CUST-0314,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Returned
+ORD-000315,2026-07-20,CUST-0315,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000316,2026-09-17,CUST-0316,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000317,2026-03-04,CUST-0317,Travel organizer,Accessories,2,49.9,22.45,11.0,Organic,Returned
+ORD-000318,2026-11-24,CUST-0318,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000319,2026-07-08,CUST-0319,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000320,2026-05-16,CUST-0320,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000321,2026-09-19,CUST-0321,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000322,2026-06-13,CUST-0322,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000323,2026-02-17,CUST-0323,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000324,2026-06-25,CUST-0324,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000325,2026-01-25,CUST-0325,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000326,2026-06-20,CUST-0326,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000327,2026-10-01,CUST-0327,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000328,2026-02-10,CUST-0328,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000329,2026-01-28,CUST-0329,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000330,2026-04-30,CUST-0330,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-000331,2026-01-30,CUST-0331,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-000332,2026-05-04,CUST-0332,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000333,2026-07-28,CUST-0333,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000334,2026-04-23,CUST-0334,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000335,2026-11-06,CUST-0335,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000336,2026-02-14,CUST-0336,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000337,2026-11-24,CUST-0337,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000338,2026-07-04,CUST-0338,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000339,2026-04-29,CUST-0339,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000340,2026-11-02,CUST-0340,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000341,2026-05-05,CUST-0341,Wireless earbuds,Electronics,3,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000342,2026-06-12,CUST-0342,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000343,2026-06-25,CUST-0343,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000344,2026-06-27,CUST-0344,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000345,2026-07-23,CUST-0345,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000346,2026-02-10,CUST-0346,Fitness band,Fitness,2,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000347,2026-10-04,CUST-0347,Weekly planner,Stationery,2,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000348,2026-01-10,CUST-0348,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000349,2026-07-10,CUST-0349,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000350,2026-10-11,CUST-0350,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000351,2025-12-30,CUST-0351,Wireless mouse,Electronics,2,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000352,2026-03-30,CUST-0352,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000353,2026-08-28,CUST-0353,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000354,2026-10-06,CUST-0354,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000355,2026-03-31,CUST-0355,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000356,2026-11-26,CUST-0356,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000357,2026-02-13,CUST-0357,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000358,2026-01-30,CUST-0358,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Returned
+ORD-000359,2026-05-19,CUST-0359,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000360,2026-02-06,CUST-0360,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000361,2026-03-17,CUST-0361,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000362,2026-09-07,CUST-0362,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000363,2026-04-23,CUST-0363,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Organic,Delivered
+ORD-000364,2026-05-15,CUST-0364,Phone case,Accessories,2,19.9,6.97,4.0,Organic,Returned
+ORD-000365,2026-10-06,CUST-0365,Yoga mat,Fitness,2,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000366,2026-06-08,CUST-0366,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000367,2026-10-13,CUST-0367,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000368,2026-03-28,CUST-0368,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000369,2026-08-24,CUST-0369,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000370,2026-05-17,CUST-0370,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000371,2026-11-04,CUST-0371,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000372,2026-01-17,CUST-0372,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000373,2026-04-18,CUST-0373,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000374,2026-04-30,CUST-0374,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Returned
+ORD-000375,2026-08-27,CUST-0375,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Returned
+ORD-000376,2026-03-20,CUST-0376,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-000377,2026-10-14,CUST-0377,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000378,2026-04-25,CUST-0378,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000379,2026-03-16,CUST-0379,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000380,2026-10-03,CUST-0380,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000381,2026-02-26,CUST-0381,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000382,2026-06-14,CUST-0382,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000383,2026-03-31,CUST-0383,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000384,2026-01-24,CUST-0384,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000385,2026-06-16,CUST-0385,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000386,2026-01-28,CUST-0386,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000387,2026-10-08,CUST-0387,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000388,2026-09-17,CUST-0388,Yoga mat,Fitness,2,39.9,15.96,6.0,Google Ads,Returned
+ORD-000389,2026-04-14,CUST-0389,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Organic,Delivered
+ORD-000390,2026-04-25,CUST-0390,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000391,2026-11-24,CUST-0391,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000392,2026-03-12,CUST-0392,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000393,2026-07-22,CUST-0393,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-000394,2026-06-29,CUST-0394,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000395,2026-05-25,CUST-0395,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000396,2026-09-11,CUST-0396,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000397,2026-03-25,CUST-0397,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000398,2026-05-09,CUST-0398,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000399,2026-07-04,CUST-0399,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000400,2026-05-01,CUST-0400,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000401,2026-06-19,CUST-0401,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Returned
+ORD-000402,2026-02-04,CUST-0402,Sleep mask,Wellness,3,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000403,2026-11-16,CUST-0403,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Google Ads,Delivered
+ORD-000404,2026-01-02,CUST-0404,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000405,2026-01-02,CUST-0405,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-000406,2026-01-19,CUST-0406,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000407,2026-02-09,CUST-0407,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000408,2026-05-02,CUST-0408,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000409,2026-05-26,CUST-0409,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000410,2026-12-02,CUST-0410,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000411,2026-03-03,CUST-0411,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000412,2026-08-28,CUST-0412,Mechanical keyboard,Electronics,3,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000413,2026-04-08,CUST-0413,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000414,2026-09-18,CUST-0414,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000415,2025-12-31,CUST-0415,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Delivered
+ORD-000416,2025-12-17,CUST-0416,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000417,2026-09-26,CUST-0417,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000418,2026-06-13,CUST-0418,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000419,2026-10-05,CUST-0419,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000420,2026-02-25,CUST-0420,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000421,2026-02-05,CUST-0421,Weekly planner,Stationery,2,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000422,2026-04-14,CUST-0422,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000423,2026-11-08,CUST-0423,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000424,2026-04-21,CUST-0424,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000425,2026-03-08,CUST-0425,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000426,2026-05-08,CUST-0426,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000427,2026-03-25,CUST-0427,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000428,2025-12-17,CUST-0428,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Returned
+ORD-000429,2026-07-23,CUST-0429,Phone case,Accessories,2,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000430,2026-03-08,CUST-0430,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000431,2026-10-29,CUST-0431,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000432,2026-09-28,CUST-0432,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000433,2026-06-26,CUST-0433,Sleep mask,Wellness,2,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000434,2026-12-01,CUST-0434,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000435,2026-08-02,CUST-0435,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-000436,2026-01-22,CUST-0436,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000437,2026-01-21,CUST-0437,Weekly planner,Stationery,2,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000438,2025-12-30,CUST-0438,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000439,2026-09-26,CUST-0439,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000440,2026-02-08,CUST-0440,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000441,2026-06-22,CUST-0441,Wireless earbuds,Electronics,3,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000442,2026-03-03,CUST-0442,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Returned
+ORD-000443,2026-04-29,CUST-0443,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000444,2026-06-02,CUST-0444,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000445,2026-09-25,CUST-0445,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000446,2026-09-09,CUST-0446,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000447,2026-04-04,CUST-0447,Phone case,Accessories,2,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000448,2026-05-28,CUST-0448,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000449,2026-06-18,CUST-0449,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000450,2026-01-15,CUST-0450,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000451,2026-10-08,CUST-0001,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Returned
+ORD-000452,2026-05-24,CUST-0210,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000453,2026-06-01,CUST-0031,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000454,2026-01-01,CUST-0017,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Meta Ads,Delivered
+ORD-000455,2026-06-25,CUST-0003,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000456,2026-05-24,CUST-0005,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Returned
+ORD-000457,2026-04-17,CUST-0005,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000458,2026-02-05,CUST-0326,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000459,2026-02-15,CUST-0117,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000460,2026-07-15,CUST-0080,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000461,2026-05-16,CUST-0025,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000462,2026-12-02,CUST-0182,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000463,2026-02-22,CUST-0138,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000464,2026-01-27,CUST-0101,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000465,2026-08-13,CUST-0035,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Returned
+ORD-000466,2026-07-08,CUST-0003,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000467,2026-02-05,CUST-0009,Phone case,Accessories,2,19.9,6.97,4.0,Organic,Delivered
+ORD-000468,2026-10-06,CUST-0189,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000469,2026-06-06,CUST-0448,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000470,2026-06-17,CUST-0346,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000471,2026-08-02,CUST-0153,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000472,2026-08-22,CUST-0013,Weekly planner,Stationery,2,14.9,4.47,3.5,Organic,Delivered
+ORD-000473,2025-12-27,CUST-0216,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000474,2026-07-28,CUST-0028,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000475,2026-05-27,CUST-0084,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000476,2026-07-21,CUST-0243,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000477,2026-04-14,CUST-0359,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000478,2026-07-29,CUST-0016,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000479,2026-01-07,CUST-0103,Travel organizer,Accessories,2,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000480,2026-06-29,CUST-0012,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000481,2026-03-09,CUST-0215,Premium cookware set,Home,3,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000482,2026-04-16,CUST-0137,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000483,2026-01-19,CUST-0405,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000484,2026-11-26,CUST-0136,Travel organizer,Accessories,2,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000485,2026-11-27,CUST-0315,Premium cookware set,Home,3,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000486,2026-07-20,CUST-0066,Fitness band,Fitness,2,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000487,2026-06-27,CUST-0094,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000488,2026-10-08,CUST-0084,Phone case,Accessories,2,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000489,2026-09-23,CUST-0008,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000490,2026-06-26,CUST-0177,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000491,2026-01-22,CUST-0205,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Returned
+ORD-000492,2026-01-07,CUST-0073,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000493,2026-12-12,CUST-0060,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000494,2026-07-14,CUST-0202,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000495,2026-08-17,CUST-0015,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000496,2026-04-02,CUST-0021,Everyday backpack,Accessories,2,89.9,40.46,8.0,Organic,Delivered
+ORD-000497,2026-01-22,CUST-0215,Mechanical keyboard,Electronics,2,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000498,2026-10-08,CUST-0116,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000499,2025-12-21,CUST-0436,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000500,2026-08-26,CUST-0082,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000501,2026-03-21,CUST-0107,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000502,2026-11-14,CUST-0002,Weekly planner,Stationery,2,14.9,4.47,3.5,Organic,Delivered
+ORD-000503,2026-09-22,CUST-0009,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000504,2026-02-20,CUST-0004,Travel organizer,Accessories,1,49.9,22.45,11.0,Organic,Delivered
+ORD-000505,2026-10-09,CUST-0051,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000506,2026-07-11,CUST-0002,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000507,2026-02-22,CUST-0253,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000508,2026-11-15,CUST-0165,Weekly planner,Stationery,2,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000509,2026-05-20,CUST-0370,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000510,2026-05-14,CUST-0130,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-000511,2026-06-05,CUST-0052,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000512,2026-01-15,CUST-0142,Weekly planner,Stationery,2,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000513,2026-10-11,CUST-0441,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000514,2026-07-16,CUST-0001,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000515,2026-08-20,CUST-0045,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000516,2026-10-19,CUST-0017,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000517,2026-12-07,CUST-0116,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000518,2026-01-05,CUST-0106,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000519,2026-08-18,CUST-0193,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000520,2026-07-20,CUST-0219,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000521,2026-01-05,CUST-0098,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000522,2026-03-24,CUST-0309,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Meta Ads,Delivered
+ORD-000523,2026-09-17,CUST-0002,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000524,2026-01-20,CUST-0066,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000525,2026-09-30,CUST-0023,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000526,2026-08-22,CUST-0082,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000527,2026-03-03,CUST-0244,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000528,2026-08-07,CUST-0079,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000529,2026-10-29,CUST-0357,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000530,2026-02-09,CUST-0001,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000531,2026-01-06,CUST-0008,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000532,2026-12-08,CUST-0302,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000533,2026-04-14,CUST-0193,Wireless mouse,Electronics,2,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000534,2026-08-15,CUST-0168,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Returned
+ORD-000535,2026-06-15,CUST-0035,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000536,2026-04-19,CUST-0315,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Returned
+ORD-000537,2026-11-22,CUST-0009,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000538,2026-02-19,CUST-0005,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000539,2026-06-04,CUST-0005,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000540,2026-06-26,CUST-0087,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000541,2026-04-08,CUST-0408,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000542,2026-03-11,CUST-0029,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000543,2026-11-15,CUST-0084,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-000544,2026-11-21,CUST-0002,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000545,2025-12-18,CUST-0276,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000546,2026-01-23,CUST-0054,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000547,2026-12-12,CUST-0062,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000548,2026-03-16,CUST-0001,Wireless mouse,Electronics,3,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000549,2026-09-15,CUST-0250,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000550,2026-03-21,CUST-0005,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000551,2026-05-22,CUST-0235,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000552,2026-11-04,CUST-0163,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000553,2026-06-04,CUST-0207,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000554,2026-11-03,CUST-0128,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000555,2026-10-28,CUST-0226,Weekly planner,Stationery,2,14.9,4.47,3.5,Organic,Delivered
+ORD-000556,2025-12-26,CUST-0011,Sleep mask,Wellness,2,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000557,2026-07-25,CUST-0001,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000558,2026-07-07,CUST-0001,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000559,2026-05-26,CUST-0005,Yoga mat,Fitness,2,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000560,2026-05-30,CUST-0093,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000561,2025-12-28,CUST-0035,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000562,2026-05-06,CUST-0418,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000563,2026-02-14,CUST-0112,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-000564,2026-04-29,CUST-0001,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000565,2026-01-01,CUST-0378,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Returned
+ORD-000566,2026-08-11,CUST-0216,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000567,2026-01-25,CUST-0006,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000568,2026-07-11,CUST-0031,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000569,2026-05-09,CUST-0003,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000570,2026-06-17,CUST-0041,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000571,2026-12-09,CUST-0226,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-000572,2026-08-13,CUST-0002,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Returned
+ORD-000573,2026-07-14,CUST-0035,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000574,2026-07-15,CUST-0006,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000575,2026-01-29,CUST-0014,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000576,2026-12-12,CUST-0054,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000577,2026-06-30,CUST-0119,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000578,2026-02-14,CUST-0259,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000579,2026-07-08,CUST-0385,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000580,2026-01-25,CUST-0023,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000581,2026-05-28,CUST-0013,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000582,2026-09-14,CUST-0009,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Google Ads,Delivered
+ORD-000583,2025-12-18,CUST-0392,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-000584,2026-05-20,CUST-0266,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000585,2026-09-28,CUST-0021,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000586,2026-04-14,CUST-0002,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Google Ads,Delivered
+ORD-000587,2026-05-15,CUST-0358,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000588,2026-03-16,CUST-0030,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000589,2026-01-09,CUST-0003,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000590,2026-01-03,CUST-0001,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Organic,Delivered
+ORD-000591,2026-10-22,CUST-0025,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000592,2026-02-21,CUST-0072,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000593,2026-01-02,CUST-0033,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000594,2026-10-23,CUST-0028,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000595,2026-10-04,CUST-0002,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000596,2026-06-20,CUST-0226,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000597,2026-07-15,CUST-0163,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000598,2026-10-21,CUST-0001,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000599,2026-09-17,CUST-0430,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000600,2026-05-22,CUST-0046,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Returned
+ORD-000601,2026-02-04,CUST-0139,Everyday backpack,Accessories,2,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000602,2026-08-28,CUST-0046,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000603,2026-10-24,CUST-0246,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000604,2026-10-18,CUST-0032,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000605,2026-02-13,CUST-0078,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000606,2026-04-25,CUST-0003,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000607,2026-02-04,CUST-0169,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000608,2026-10-17,CUST-0022,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000609,2026-10-06,CUST-0072,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000610,2026-01-19,CUST-0063,Weekly planner,Stationery,2,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000611,2026-09-11,CUST-0006,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000612,2026-12-11,CUST-0001,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000613,2026-01-15,CUST-0035,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000614,2026-04-09,CUST-0043,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Returned
+ORD-000615,2026-11-29,CUST-0235,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000616,2026-04-06,CUST-0006,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Returned
+ORD-000617,2026-06-11,CUST-0003,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-000618,2026-08-26,CUST-0207,Everyday backpack,Accessories,3,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000619,2026-07-16,CUST-0265,Wireless mouse,Electronics,2,34.9,13.96,4.5,Meta Ads,Returned
+ORD-000620,2026-11-01,CUST-0015,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000621,2026-02-17,CUST-0219,Travel organizer,Accessories,1,49.9,22.45,11.0,Organic,Returned
+ORD-000622,2026-02-03,CUST-0114,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000623,2026-06-19,CUST-0009,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000624,2026-07-19,CUST-0006,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000625,2026-01-02,CUST-0291,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Meta Ads,Delivered
+ORD-000626,2026-11-15,CUST-0200,Everyday backpack,Accessories,3,89.9,40.46,8.0,Organic,Delivered
+ORD-000627,2026-08-10,CUST-0004,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-000628,2026-05-28,CUST-0013,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-000629,2026-04-28,CUST-0016,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000630,2026-07-26,CUST-0214,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000631,2026-02-21,CUST-0053,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-000632,2026-04-25,CUST-0187,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000633,2026-05-26,CUST-0283,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000634,2026-07-23,CUST-0010,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000635,2026-06-23,CUST-0094,Phone case,Accessories,2,19.9,6.97,4.0,Organic,Delivered
+ORD-000636,2026-04-24,CUST-0001,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-000637,2026-05-10,CUST-0006,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000638,2026-09-25,CUST-0004,Fast charger,Electronics,2,29.9,11.96,4.0,Organic,Delivered
+ORD-000639,2026-11-03,CUST-0003,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Returned
+ORD-000640,2026-07-12,CUST-0006,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000641,2026-10-28,CUST-0046,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000642,2026-01-01,CUST-0004,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000643,2026-05-13,CUST-0027,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000644,2026-10-24,CUST-0011,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000645,2026-10-08,CUST-0020,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000646,2026-02-06,CUST-0002,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000647,2026-09-29,CUST-0180,Fast charger,Electronics,2,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000648,2026-10-25,CUST-0050,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000649,2026-05-10,CUST-0185,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000650,2026-03-07,CUST-0017,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000651,2026-12-02,CUST-0018,Fitness band,Fitness,2,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000652,2026-03-30,CUST-0020,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000653,2026-08-15,CUST-0133,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000654,2026-03-20,CUST-0068,Fast charger,Electronics,2,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000655,2026-05-31,CUST-0031,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000656,2026-04-18,CUST-0031,Mechanical keyboard,Electronics,2,54.9,24.71,6.5,Organic,Delivered
+ORD-000657,2026-08-03,CUST-0001,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000658,2026-07-22,CUST-0387,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000659,2026-11-03,CUST-0043,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000660,2026-11-05,CUST-0005,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000661,2026-05-29,CUST-0246,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000662,2026-07-10,CUST-0135,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000663,2026-11-01,CUST-0280,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000664,2026-01-08,CUST-0115,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000665,2025-12-21,CUST-0004,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000666,2026-08-05,CUST-0028,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000667,2026-10-16,CUST-0223,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000668,2026-11-13,CUST-0245,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Returned
+ORD-000669,2026-03-29,CUST-0123,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000670,2026-08-07,CUST-0094,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000671,2026-03-30,CUST-0149,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000672,2026-06-12,CUST-0001,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000673,2026-03-07,CUST-0367,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-000674,2026-08-10,CUST-0138,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000675,2026-06-08,CUST-0016,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000676,2026-03-26,CUST-0001,Travel organizer,Accessories,3,49.9,22.45,11.0,Organic,Delivered
+ORD-000677,2026-07-24,CUST-0002,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000678,2026-06-10,CUST-0002,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000679,2026-04-22,CUST-0021,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-000680,2026-03-11,CUST-0448,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Returned
+ORD-000681,2026-08-18,CUST-0001,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000682,2026-06-27,CUST-0161,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000683,2026-10-23,CUST-0282,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Returned
+ORD-000684,2026-10-04,CUST-0044,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000685,2026-03-24,CUST-0356,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000686,2026-02-21,CUST-0054,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000687,2026-02-28,CUST-0256,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000688,2026-07-07,CUST-0004,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000689,2026-04-28,CUST-0267,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000690,2026-02-19,CUST-0009,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000691,2026-10-15,CUST-0052,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000692,2026-08-02,CUST-0009,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000693,2025-12-20,CUST-0245,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000694,2026-10-30,CUST-0270,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000695,2026-07-15,CUST-0038,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000696,2026-04-28,CUST-0001,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000697,2026-10-05,CUST-0003,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000698,2026-09-05,CUST-0223,Travel organizer,Accessories,2,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000699,2026-02-20,CUST-0124,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-000700,2026-09-05,CUST-0002,Insulated lunch bag,Accessories,2,24.9,9.96,4.0,Google Ads,Delivered
+ORD-000701,2026-06-29,CUST-0004,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000702,2026-05-08,CUST-0001,Fitness band,Fitness,2,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000703,2026-09-18,CUST-0001,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000704,2026-09-30,CUST-0017,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000705,2026-05-19,CUST-0013,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000706,2026-05-15,CUST-0002,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000707,2026-03-12,CUST-0077,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Returned
+ORD-000708,2026-03-12,CUST-0224,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000709,2026-07-30,CUST-0093,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000710,2026-07-25,CUST-0010,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000711,2026-08-18,CUST-0079,Wireless mouse,Electronics,3,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000712,2026-11-17,CUST-0139,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000713,2026-05-31,CUST-0098,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Organic,Delivered
+ORD-000714,2026-02-15,CUST-0279,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000715,2025-12-20,CUST-0030,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000716,2026-09-10,CUST-0092,Weekly planner,Stationery,2,14.9,4.47,3.5,Organic,Delivered
+ORD-000717,2026-09-17,CUST-0413,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000718,2026-03-21,CUST-0012,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000719,2026-06-24,CUST-0116,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000720,2026-12-04,CUST-0278,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000721,2026-03-21,CUST-0005,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Delivered
+ORD-000722,2026-05-27,CUST-0033,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Returned
+ORD-000723,2026-05-06,CUST-0024,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000724,2026-03-03,CUST-0135,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000725,2026-02-17,CUST-0228,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000726,2026-09-16,CUST-0188,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000727,2026-02-28,CUST-0387,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000728,2026-08-24,CUST-0356,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000729,2026-11-06,CUST-0067,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000730,2026-10-31,CUST-0006,Sleep mask,Wellness,2,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000731,2026-12-10,CUST-0185,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000732,2026-10-21,CUST-0002,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000733,2026-09-21,CUST-0049,Everyday backpack,Accessories,2,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000734,2026-10-25,CUST-0034,Weekly planner,Stationery,2,14.9,4.47,3.5,Organic,Delivered
+ORD-000735,2026-08-22,CUST-0099,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000736,2026-07-05,CUST-0279,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000737,2026-09-24,CUST-0027,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000738,2026-02-14,CUST-0331,Premium cookware set,Home,3,59.9,29.95,18.0,Organic,Delivered
+ORD-000739,2026-01-15,CUST-0168,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000740,2026-09-01,CUST-0006,Premium cookware set,Home,3,59.9,29.95,18.0,Google Ads,Returned
+ORD-000741,2026-03-14,CUST-0088,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000742,2026-02-26,CUST-0012,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000743,2026-11-01,CUST-0001,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000744,2026-12-02,CUST-0109,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000745,2026-10-17,CUST-0421,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000746,2026-10-30,CUST-0064,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000747,2026-09-11,CUST-0033,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000748,2026-07-31,CUST-0056,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000749,2026-01-07,CUST-0163,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000750,2026-03-07,CUST-0413,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000751,2025-12-29,CUST-0076,Fitness band,Fitness,2,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000752,2026-11-05,CUST-0314,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-000753,2026-03-26,CUST-0001,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000754,2026-04-30,CUST-0119,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000755,2026-10-12,CUST-0415,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000756,2026-01-28,CUST-0154,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000757,2026-11-11,CUST-0023,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000758,2026-03-24,CUST-0088,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000759,2026-03-23,CUST-0228,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000760,2026-02-20,CUST-0005,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000761,2026-10-25,CUST-0360,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000762,2026-08-02,CUST-0313,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000763,2026-07-27,CUST-0113,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000764,2026-05-27,CUST-0153,Everyday backpack,Accessories,2,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000765,2026-07-31,CUST-0012,Wireless mouse,Electronics,2,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-000766,2026-07-25,CUST-0254,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Organic,Delivered
+ORD-000767,2026-08-21,CUST-0156,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000768,2026-07-31,CUST-0050,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000769,2026-05-21,CUST-0002,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Returned
+ORD-000770,2026-03-27,CUST-0300,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000771,2026-03-22,CUST-0171,Everyday backpack,Accessories,2,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000772,2026-11-16,CUST-0008,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000773,2026-07-28,CUST-0352,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000774,2026-01-01,CUST-0038,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000775,2026-04-17,CUST-0106,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000776,2025-12-28,CUST-0006,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000777,2026-08-28,CUST-0001,Skincare set,Beauty,2,64.9,22.72,5.5,Google Ads,Delivered
+ORD-000778,2026-05-20,CUST-0151,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000779,2026-04-17,CUST-0409,Mechanical keyboard,Electronics,2,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000780,2026-08-08,CUST-0110,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000781,2026-07-28,CUST-0173,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000782,2026-04-21,CUST-0028,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000783,2026-12-12,CUST-0121,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000784,2026-01-18,CUST-0277,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000785,2026-06-26,CUST-0155,Phone case,Accessories,3,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000786,2025-12-16,CUST-0294,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000787,2026-08-14,CUST-0008,Phone case,Accessories,2,19.9,6.97,4.0,Organic,Delivered
+ORD-000788,2026-01-11,CUST-0241,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000789,2026-07-17,CUST-0001,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000790,2025-12-18,CUST-0036,Premium cookware set,Home,3,59.9,29.95,18.0,Organic,Delivered
+ORD-000791,2025-12-29,CUST-0027,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000792,2026-03-31,CUST-0340,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000793,2026-07-18,CUST-0139,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000794,2026-09-13,CUST-0015,Yoga mat,Fitness,2,39.9,15.96,6.0,Organic,Delivered
+ORD-000795,2026-08-23,CUST-0138,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000796,2026-08-04,CUST-0229,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000797,2026-01-25,CUST-0004,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000798,2026-04-03,CUST-0002,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000799,2026-09-29,CUST-0079,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000800,2026-04-25,CUST-0041,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000801,2026-06-28,CUST-0007,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000802,2026-07-28,CUST-0127,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000803,2026-10-31,CUST-0098,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000804,2026-04-15,CUST-0046,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000805,2026-12-08,CUST-0009,Desk lamp,Home,2,44.9,17.96,6.0,Organic,Delivered
+ORD-000806,2026-12-13,CUST-0079,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000807,2026-10-10,CUST-0161,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000808,2026-11-22,CUST-0021,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000809,2026-06-26,CUST-0184,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000810,2026-04-09,CUST-0004,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Meta Ads,Delivered
+ORD-000811,2026-05-23,CUST-0386,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-000812,2026-12-04,CUST-0431,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000813,2026-11-26,CUST-0032,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000814,2026-02-14,CUST-0216,Fast charger,Electronics,3,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000815,2025-12-27,CUST-0137,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000816,2025-12-21,CUST-0004,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000817,2026-01-11,CUST-0124,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000818,2026-05-15,CUST-0120,Mechanical keyboard,Electronics,2,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000819,2026-10-18,CUST-0178,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000820,2026-03-23,CUST-0113,Yoga mat,Fitness,3,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000821,2026-03-10,CUST-0041,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000822,2026-12-14,CUST-0369,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000823,2026-04-07,CUST-0003,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000824,2026-10-25,CUST-0072,Wireless mouse,Electronics,2,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000825,2026-08-02,CUST-0054,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000826,2026-07-20,CUST-0007,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000827,2026-11-22,CUST-0045,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000828,2026-05-05,CUST-0133,Desk lamp,Home,2,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000829,2026-06-23,CUST-0187,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Returned
+ORD-000830,2026-06-01,CUST-0403,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000831,2026-09-21,CUST-0044,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000832,2026-09-25,CUST-0002,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000833,2026-05-05,CUST-0062,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000834,2025-12-30,CUST-0030,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000835,2026-04-10,CUST-0324,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000836,2026-07-08,CUST-0001,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000837,2026-03-01,CUST-0077,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-000838,2025-12-28,CUST-0306,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000839,2026-06-21,CUST-0142,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000840,2026-02-05,CUST-0005,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000841,2026-04-06,CUST-0006,Skincare set,Beauty,2,64.9,22.72,5.5,Meta Ads,Returned
+ORD-000842,2026-07-26,CUST-0065,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000843,2026-08-17,CUST-0131,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Returned
+ORD-000844,2026-04-04,CUST-0097,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000845,2026-10-24,CUST-0067,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000846,2026-02-09,CUST-0086,Yoga mat,Fitness,2,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000847,2026-01-14,CUST-0323,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000848,2026-08-23,CUST-0031,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000849,2026-01-13,CUST-0213,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000850,2026-12-14,CUST-0003,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000851,2026-03-23,CUST-0406,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000852,2026-05-20,CUST-0330,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Returned
+ORD-000853,2026-05-28,CUST-0008,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000854,2026-05-17,CUST-0008,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000855,2026-04-29,CUST-0148,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000856,2026-12-13,CUST-0069,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000857,2026-04-12,CUST-0372,Skincare set,Beauty,2,64.9,22.72,5.5,Organic,Delivered
+ORD-000858,2026-09-18,CUST-0344,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000859,2026-07-04,CUST-0036,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000860,2026-08-10,CUST-0424,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000861,2026-10-08,CUST-0413,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000862,2025-12-21,CUST-0319,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000863,2026-08-26,CUST-0190,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000864,2026-01-05,CUST-0019,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000865,2026-03-13,CUST-0419,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000866,2026-04-14,CUST-0004,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000867,2026-03-17,CUST-0172,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Returned
+ORD-000868,2026-12-03,CUST-0246,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000869,2026-09-24,CUST-0002,Wireless earbuds,Electronics,3,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000870,2026-07-17,CUST-0005,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000871,2026-02-03,CUST-0030,Phone case,Accessories,2,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000872,2026-03-03,CUST-0297,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000873,2025-12-26,CUST-0236,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-000874,2025-12-30,CUST-0036,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000875,2026-02-01,CUST-0001,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Organic,Delivered
+ORD-000876,2026-01-25,CUST-0050,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000877,2026-02-10,CUST-0203,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000878,2025-12-31,CUST-0008,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000879,2026-11-25,CUST-0189,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-000880,2026-08-07,CUST-0004,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000881,2026-07-03,CUST-0374,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000882,2026-07-14,CUST-0122,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-000883,2026-07-06,CUST-0030,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-000884,2026-09-25,CUST-0075,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000885,2026-08-28,CUST-0003,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-000886,2026-02-02,CUST-0019,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-000887,2026-12-11,CUST-0259,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Meta Ads,Delivered
+ORD-000888,2026-01-31,CUST-0013,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000889,2026-10-18,CUST-0318,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Returned
+ORD-000890,2026-06-07,CUST-0018,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000891,2026-01-16,CUST-0063,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000892,2026-03-15,CUST-0387,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000893,2026-08-28,CUST-0010,Fast charger,Electronics,2,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000894,2025-12-21,CUST-0003,Weekly planner,Stationery,2,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000895,2026-11-09,CUST-0048,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-000896,2026-11-01,CUST-0055,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000897,2026-08-21,CUST-0014,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000898,2026-07-07,CUST-0052,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Returned
+ORD-000899,2026-02-02,CUST-0081,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000900,2026-06-15,CUST-0001,Skincare set,Beauty,2,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-000901,2026-11-01,CUST-0228,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Returned
+ORD-000902,2026-11-30,CUST-0035,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000903,2026-03-11,CUST-0005,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000904,2026-01-18,CUST-0020,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-000905,2026-10-13,CUST-0088,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Returned
+ORD-000906,2026-11-02,CUST-0038,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000907,2026-05-18,CUST-0337,Desk lamp,Home,2,44.9,17.96,6.0,Organic,Delivered
+ORD-000908,2026-02-03,CUST-0005,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000909,2026-11-18,CUST-0007,Yoga mat,Fitness,2,39.9,15.96,6.0,Organic,Delivered
+ORD-000910,2026-03-09,CUST-0443,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000911,2026-02-21,CUST-0014,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000912,2026-10-25,CUST-0004,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000913,2026-06-30,CUST-0008,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000914,2026-06-12,CUST-0102,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Returned
+ORD-000915,2026-08-24,CUST-0006,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000916,2026-01-02,CUST-0017,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000917,2026-07-12,CUST-0056,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000918,2026-07-25,CUST-0133,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000919,2026-01-29,CUST-0082,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000920,2026-11-30,CUST-0001,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000921,2026-11-27,CUST-0214,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000922,2026-09-30,CUST-0449,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000923,2026-07-20,CUST-0216,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000924,2026-12-10,CUST-0003,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000925,2026-09-22,CUST-0244,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000926,2026-03-01,CUST-0006,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000927,2026-06-15,CUST-0189,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-000928,2026-08-18,CUST-0012,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-000929,2026-04-19,CUST-0341,Desk lamp,Home,2,44.9,17.96,6.0,Organic,Delivered
+ORD-000930,2026-10-24,CUST-0001,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-000931,2026-08-03,CUST-0265,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000932,2026-02-18,CUST-0034,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-000933,2026-08-23,CUST-0074,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000934,2026-04-13,CUST-0300,Phone case,Accessories,2,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000935,2026-08-20,CUST-0314,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000936,2026-06-13,CUST-0010,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-000937,2026-06-29,CUST-0141,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000938,2026-09-24,CUST-0061,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-000939,2026-02-15,CUST-0013,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-000940,2026-11-17,CUST-0001,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000941,2026-03-02,CUST-0074,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-000942,2026-11-02,CUST-0184,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000943,2026-08-25,CUST-0058,Phone case,Accessories,2,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000944,2026-09-13,CUST-0234,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000945,2026-04-27,CUST-0006,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000946,2026-12-07,CUST-0034,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-000947,2026-09-30,CUST-0069,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000948,2026-03-18,CUST-0335,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000949,2026-02-10,CUST-0062,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000950,2026-05-09,CUST-0374,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-000951,2026-08-20,CUST-0001,Phone case,Accessories,2,19.9,6.97,4.0,Google Ads,Returned
+ORD-000952,2025-12-24,CUST-0214,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000953,2026-11-03,CUST-0014,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-000954,2025-12-17,CUST-0041,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000955,2026-06-06,CUST-0076,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000956,2026-09-27,CUST-0023,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-000957,2026-03-01,CUST-0015,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000958,2026-05-18,CUST-0153,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-000959,2026-04-12,CUST-0007,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000960,2026-10-06,CUST-0027,Mechanical keyboard,Electronics,2,54.9,24.71,6.5,Google Ads,Delivered
+ORD-000961,2025-12-22,CUST-0198,Everyday backpack,Accessories,2,89.9,40.46,8.0,Meta Ads,Returned
+ORD-000962,2026-03-09,CUST-0071,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000963,2026-01-24,CUST-0001,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000964,2026-05-07,CUST-0005,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Returned
+ORD-000965,2026-06-02,CUST-0033,Fast charger,Electronics,2,29.9,11.96,4.0,Google Ads,Returned
+ORD-000966,2026-02-13,CUST-0139,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000967,2026-12-10,CUST-0007,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000968,2026-11-28,CUST-0242,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Returned
+ORD-000969,2026-01-04,CUST-0164,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-000970,2026-07-27,CUST-0001,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000971,2026-03-25,CUST-0038,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-000972,2026-03-04,CUST-0354,Weekly planner,Stationery,2,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-000973,2026-02-08,CUST-0404,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000974,2026-09-17,CUST-0040,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-000975,2026-10-17,CUST-0002,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000976,2026-02-24,CUST-0309,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-000977,2026-08-13,CUST-0034,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-000978,2026-02-18,CUST-0055,Phone case,Accessories,2,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000979,2026-08-25,CUST-0015,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-000980,2026-03-26,CUST-0022,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-000981,2026-05-25,CUST-0015,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000982,2026-04-16,CUST-0002,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000983,2025-12-31,CUST-0097,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000984,2026-08-14,CUST-0190,Travel organizer,Accessories,2,49.9,22.45,11.0,Meta Ads,Returned
+ORD-000985,2026-02-02,CUST-0009,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-000986,2026-01-10,CUST-0004,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-000987,2026-04-13,CUST-0290,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-000988,2026-02-24,CUST-0331,Sleep mask,Wellness,2,12.9,3.87,3.5,Google Ads,Delivered
+ORD-000989,2026-07-25,CUST-0431,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Returned
+ORD-000990,2026-05-13,CUST-0004,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-000991,2025-12-29,CUST-0069,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-000992,2026-07-07,CUST-0004,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-000993,2026-07-02,CUST-0010,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-000994,2026-07-31,CUST-0008,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-000995,2026-08-30,CUST-0032,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-000996,2026-04-29,CUST-0031,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-000997,2026-10-25,CUST-0098,Travel organizer,Accessories,1,49.9,22.45,11.0,Organic,Delivered
+ORD-000998,2026-09-06,CUST-0089,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-000999,2026-09-16,CUST-0005,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001000,2026-03-17,CUST-0326,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-001001,2026-02-28,CUST-0020,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001002,2026-08-07,CUST-0006,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-001003,2026-06-14,CUST-0052,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001004,2026-05-19,CUST-0247,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-001005,2026-02-24,CUST-0404,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001006,2026-07-02,CUST-0424,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001007,2026-06-03,CUST-0190,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-001008,2026-01-22,CUST-0396,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-001009,2026-11-09,CUST-0125,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001010,2025-12-17,CUST-0022,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001011,2026-06-13,CUST-0016,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001012,2026-12-04,CUST-0052,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001013,2026-11-05,CUST-0014,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001014,2026-04-17,CUST-0003,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001015,2026-11-03,CUST-0038,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Returned
+ORD-001016,2026-05-30,CUST-0002,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001017,2026-10-09,CUST-0018,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001018,2026-07-02,CUST-0001,Desk lamp,Home,2,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001019,2026-03-10,CUST-0303,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-001020,2026-02-13,CUST-0164,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001021,2026-01-22,CUST-0310,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-001022,2026-10-31,CUST-0028,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001023,2026-12-15,CUST-0015,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-001024,2026-03-17,CUST-0005,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-001025,2026-12-11,CUST-0385,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-001026,2026-03-10,CUST-0108,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-001027,2026-09-23,CUST-0091,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001028,2026-11-05,CUST-0263,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Returned
+ORD-001029,2025-12-25,CUST-0211,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-001030,2026-05-18,CUST-0194,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001031,2026-04-26,CUST-0005,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001032,2026-12-06,CUST-0120,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-001033,2026-07-24,CUST-0001,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Returned
+ORD-001034,2026-09-29,CUST-0183,Travel organizer,Accessories,1,49.9,22.45,11.0,Meta Ads,Delivered
+ORD-001035,2026-04-04,CUST-0044,Yoga mat,Fitness,3,39.9,15.96,6.0,Google Ads,Delivered
+ORD-001036,2026-10-02,CUST-0232,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-001037,2026-09-08,CUST-0002,Phone case,Accessories,2,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001038,2026-08-10,CUST-0035,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001039,2026-09-05,CUST-0013,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Organic,Returned
+ORD-001040,2026-04-17,CUST-0075,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Organic,Delivered
+ORD-001041,2026-11-24,CUST-0373,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001042,2026-07-16,CUST-0004,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-001043,2026-10-19,CUST-0296,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Returned
+ORD-001044,2026-02-19,CUST-0001,Yoga mat,Fitness,1,39.9,15.96,6.0,Organic,Delivered
+ORD-001045,2025-12-27,CUST-0001,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001046,2026-09-26,CUST-0033,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001047,2026-01-29,CUST-0026,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001048,2026-10-22,CUST-0005,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Returned
+ORD-001049,2026-06-21,CUST-0427,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-001050,2026-06-15,CUST-0008,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-001051,2026-03-04,CUST-0001,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001052,2026-06-20,CUST-0008,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001053,2026-03-07,CUST-0300,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001054,2026-03-13,CUST-0052,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001055,2026-09-12,CUST-0128,Desk lamp,Home,2,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001056,2026-07-04,CUST-0031,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001057,2026-03-22,CUST-0082,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-001058,2026-05-20,CUST-0006,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Returned
+ORD-001059,2026-10-10,CUST-0076,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001060,2026-11-29,CUST-0003,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001061,2025-12-21,CUST-0140,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001062,2026-12-09,CUST-0011,Wireless mouse,Electronics,2,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001063,2026-11-05,CUST-0065,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-001064,2026-05-17,CUST-0031,Wireless mouse,Electronics,2,34.9,13.96,4.5,Organic,Delivered
+ORD-001065,2026-03-20,CUST-0002,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001066,2026-03-25,CUST-0021,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001067,2026-03-21,CUST-0079,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001068,2026-03-05,CUST-0386,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001069,2026-04-25,CUST-0129,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001070,2026-03-09,CUST-0003,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001071,2026-05-03,CUST-0006,Insulated lunch bag,Accessories,2,24.9,9.96,4.0,Organic,Delivered
+ORD-001072,2026-06-08,CUST-0087,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Google Ads,Delivered
+ORD-001073,2026-08-14,CUST-0261,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Returned
+ORD-001074,2026-08-07,CUST-0211,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Returned
+ORD-001075,2026-11-28,CUST-0400,Premium cookware set,Home,3,59.9,29.95,18.0,Google Ads,Returned
+ORD-001076,2026-07-14,CUST-0074,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Organic,Returned
+ORD-001077,2025-12-27,CUST-0010,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Organic,Delivered
+ORD-001078,2026-02-26,CUST-0072,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001079,2026-06-11,CUST-0030,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001080,2026-02-26,CUST-0014,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Returned
+ORD-001081,2026-04-12,CUST-0188,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-001082,2026-10-28,CUST-0158,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001083,2026-11-05,CUST-0186,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-001084,2026-05-07,CUST-0026,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-001085,2026-01-15,CUST-0302,Travel organizer,Accessories,2,49.9,22.45,11.0,Organic,Delivered
+ORD-001086,2026-11-18,CUST-0126,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001087,2026-04-02,CUST-0083,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001088,2026-05-01,CUST-0149,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Google Ads,Delivered
+ORD-001089,2026-05-28,CUST-0003,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-001090,2026-03-10,CUST-0060,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Returned
+ORD-001091,2026-10-10,CUST-0068,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Returned
+ORD-001092,2026-02-26,CUST-0009,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001093,2026-11-09,CUST-0189,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001094,2026-10-19,CUST-0155,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Returned
+ORD-001095,2026-02-14,CUST-0028,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-001096,2026-05-03,CUST-0006,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Returned
+ORD-001097,2025-12-30,CUST-0359,Travel organizer,Accessories,1,49.9,22.45,11.0,Organic,Delivered
+ORD-001098,2026-11-18,CUST-0286,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001099,2026-07-21,CUST-0005,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-001100,2026-12-04,CUST-0003,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001101,2026-08-05,CUST-0010,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001102,2026-01-07,CUST-0441,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001103,2026-09-19,CUST-0143,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001104,2026-04-21,CUST-0163,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Returned
+ORD-001105,2026-01-12,CUST-0036,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001106,2026-06-01,CUST-0019,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-001107,2026-07-07,CUST-0421,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001108,2026-04-25,CUST-0002,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001109,2026-07-12,CUST-0001,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Returned
+ORD-001110,2026-06-18,CUST-0006,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-001111,2026-07-27,CUST-0445,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001112,2026-11-30,CUST-0311,Sleep mask,Wellness,2,12.9,3.87,3.5,Organic,Delivered
+ORD-001113,2026-05-28,CUST-0011,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-001114,2026-02-05,CUST-0035,Fitness band,Fitness,2,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001115,2026-05-11,CUST-0043,Weekly planner,Stationery,3,14.9,4.47,3.5,Organic,Returned
+ORD-001116,2026-09-01,CUST-0025,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001117,2026-10-06,CUST-0155,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001118,2026-10-02,CUST-0076,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001119,2026-03-18,CUST-0006,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001120,2026-11-30,CUST-0023,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-001121,2026-05-03,CUST-0042,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-001122,2026-09-29,CUST-0128,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001123,2026-02-05,CUST-0008,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-001124,2026-08-19,CUST-0115,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001125,2026-04-02,CUST-0158,Phone case,Accessories,2,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001126,2026-05-31,CUST-0135,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001127,2026-12-08,CUST-0008,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Delivered
+ORD-001128,2026-09-03,CUST-0011,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Returned
+ORD-001129,2026-02-03,CUST-0362,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Meta Ads,Returned
+ORD-001130,2026-05-22,CUST-0054,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001131,2026-05-28,CUST-0260,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-001132,2025-12-20,CUST-0106,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001133,2026-11-24,CUST-0052,Yoga mat,Fitness,2,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001134,2026-11-25,CUST-0082,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Google Ads,Delivered
+ORD-001135,2026-07-19,CUST-0124,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001136,2026-09-21,CUST-0218,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001137,2026-10-04,CUST-0001,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001138,2026-09-14,CUST-0003,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-001139,2026-05-18,CUST-0163,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001140,2026-09-03,CUST-0053,Sleep mask,Wellness,2,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-001141,2025-12-16,CUST-0024,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001142,2026-04-29,CUST-0004,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001143,2026-03-29,CUST-0170,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001144,2026-09-19,CUST-0087,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001145,2026-10-02,CUST-0140,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001146,2026-05-01,CUST-0044,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001147,2026-12-14,CUST-0331,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001148,2026-03-12,CUST-0055,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-001149,2026-01-12,CUST-0066,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-001150,2026-08-12,CUST-0002,Fast charger,Electronics,2,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001151,2026-08-31,CUST-0123,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001152,2026-11-29,CUST-0137,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-001153,2026-11-20,CUST-0020,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-001154,2026-01-11,CUST-0006,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001155,2026-04-26,CUST-0228,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001156,2026-07-03,CUST-0001,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001157,2026-03-09,CUST-0002,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001158,2026-06-30,CUST-0004,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-001159,2026-10-21,CUST-0162,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-001160,2025-12-28,CUST-0078,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001161,2026-07-06,CUST-0170,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001162,2026-02-04,CUST-0121,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001163,2026-09-14,CUST-0125,Phone case,Accessories,2,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001164,2026-10-16,CUST-0019,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001165,2026-02-03,CUST-0004,Skincare set,Beauty,3,64.9,22.72,5.5,Google Ads,Delivered
+ORD-001166,2026-01-23,CUST-0026,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001167,2026-11-11,CUST-0159,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001168,2025-12-29,CUST-0024,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001169,2026-09-17,CUST-0095,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-001170,2026-04-17,CUST-0357,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001171,2026-03-16,CUST-0062,Fast charger,Electronics,2,29.9,11.96,4.0,Google Ads,Returned
+ORD-001172,2026-11-17,CUST-0251,Fitness band,Fitness,2,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001173,2026-03-16,CUST-0182,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Returned
+ORD-001174,2026-06-17,CUST-0025,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-001175,2026-06-06,CUST-0275,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-001176,2026-02-14,CUST-0096,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-001177,2025-12-17,CUST-0021,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-001178,2026-04-28,CUST-0067,Travel organizer,Accessories,2,49.9,22.45,11.0,Meta Ads,Returned
+ORD-001179,2026-06-07,CUST-0077,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001180,2026-12-03,CUST-0347,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Returned
+ORD-001181,2026-04-12,CUST-0006,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Returned
+ORD-001182,2026-10-26,CUST-0219,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Delivered
+ORD-001183,2026-11-27,CUST-0151,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001184,2026-11-23,CUST-0076,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001185,2026-11-22,CUST-0002,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-001186,2026-07-09,CUST-0196,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001187,2026-03-18,CUST-0009,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001188,2026-07-28,CUST-0004,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-001189,2026-03-13,CUST-0091,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001190,2026-07-23,CUST-0005,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-001191,2026-03-14,CUST-0022,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-001192,2026-10-22,CUST-0058,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-001193,2026-02-15,CUST-0037,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001194,2026-06-28,CUST-0051,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Returned
+ORD-001195,2026-04-21,CUST-0147,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001196,2026-10-27,CUST-0241,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001197,2026-08-19,CUST-0172,Phone case,Accessories,2,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001198,2026-06-12,CUST-0328,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001199,2026-07-02,CUST-0144,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001200,2026-04-23,CUST-0060,Desk lamp,Home,2,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-001201,2026-03-30,CUST-0028,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-001202,2026-01-17,CUST-0236,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001203,2026-08-15,CUST-0055,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001204,2026-06-24,CUST-0417,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001205,2026-02-28,CUST-0047,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Google Ads,Delivered
+ORD-001206,2026-11-06,CUST-0012,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Returned
+ORD-001207,2026-02-13,CUST-0271,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001208,2026-05-22,CUST-0258,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001209,2026-06-04,CUST-0251,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-001210,2026-10-05,CUST-0002,Travel organizer,Accessories,2,49.9,22.45,11.0,Organic,Returned
+ORD-001211,2026-10-01,CUST-0127,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001212,2026-05-01,CUST-0019,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001213,2026-01-02,CUST-0023,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-001214,2026-06-22,CUST-0048,Insulated lunch bag,Accessories,3,24.9,9.96,4.0,Google Ads,Delivered
+ORD-001215,2026-10-11,CUST-0115,Phone case,Accessories,2,19.9,6.97,4.0,Meta Ads,Returned
+ORD-001216,2026-12-15,CUST-0334,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-001217,2026-11-30,CUST-0030,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-001218,2026-06-03,CUST-0038,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001219,2026-10-05,CUST-0010,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001220,2026-09-28,CUST-0360,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-001221,2026-01-18,CUST-0004,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001222,2026-10-07,CUST-0063,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001223,2025-12-24,CUST-0043,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001224,2026-03-08,CUST-0007,Phone case,Accessories,2,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001225,2026-12-12,CUST-0011,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Returned
+ORD-001226,2026-05-19,CUST-0012,Phone case,Accessories,2,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001227,2026-04-12,CUST-0001,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001228,2026-10-04,CUST-0062,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001229,2026-07-25,CUST-0292,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001230,2026-04-18,CUST-0323,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001231,2026-03-14,CUST-0146,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-001232,2026-12-10,CUST-0001,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001233,2026-05-14,CUST-0058,Wireless mouse,Electronics,1,34.9,13.96,4.5,Organic,Delivered
+ORD-001234,2025-12-25,CUST-0019,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001235,2026-11-14,CUST-0183,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001236,2026-07-19,CUST-0096,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001237,2026-04-01,CUST-0018,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001238,2026-07-28,CUST-0014,Fast charger,Electronics,2,29.9,11.96,4.0,Meta Ads,Returned
+ORD-001239,2026-02-16,CUST-0003,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001240,2025-12-22,CUST-0032,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001241,2026-11-02,CUST-0078,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001242,2026-05-18,CUST-0257,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-001243,2026-08-30,CUST-0049,Fast charger,Electronics,1,29.9,11.96,4.0,Organic,Delivered
+ORD-001244,2026-10-17,CUST-0001,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001245,2026-03-18,CUST-0060,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001246,2026-03-19,CUST-0037,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001247,2026-01-02,CUST-0363,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001248,2026-03-18,CUST-0396,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-001249,2026-07-29,CUST-0047,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-001250,2026-05-29,CUST-0003,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001251,2026-09-07,CUST-0013,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001252,2026-12-10,CUST-0442,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-001253,2026-10-23,CUST-0001,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001254,2026-11-28,CUST-0182,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001255,2026-08-26,CUST-0375,Mechanical keyboard,Electronics,2,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001256,2026-02-09,CUST-0170,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001257,2026-09-12,CUST-0333,Weekly planner,Stationery,2,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001258,2026-11-07,CUST-0014,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-001259,2026-01-08,CUST-0017,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-001260,2026-11-14,CUST-0006,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001261,2026-08-02,CUST-0002,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001262,2026-05-28,CUST-0424,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001263,2026-08-26,CUST-0005,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001264,2026-11-28,CUST-0050,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001265,2026-04-05,CUST-0014,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001266,2026-08-01,CUST-0369,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-001267,2025-12-18,CUST-0037,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001268,2026-11-10,CUST-0048,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-001269,2026-04-13,CUST-0394,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-001270,2026-07-13,CUST-0440,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Returned
+ORD-001271,2026-03-17,CUST-0399,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001272,2026-07-20,CUST-0275,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001273,2026-09-09,CUST-0001,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-001274,2026-04-10,CUST-0003,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001275,2026-09-08,CUST-0189,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001276,2026-03-14,CUST-0012,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001277,2026-12-07,CUST-0406,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Returned
+ORD-001278,2026-10-16,CUST-0229,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001279,2026-03-16,CUST-0076,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001280,2026-10-04,CUST-0360,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001281,2026-08-13,CUST-0341,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001282,2026-07-11,CUST-0007,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001283,2026-11-13,CUST-0115,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001284,2026-08-25,CUST-0067,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Returned
+ORD-001285,2026-01-02,CUST-0026,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001286,2026-07-04,CUST-0155,Weekly planner,Stationery,2,14.9,4.47,3.5,Organic,Delivered
+ORD-001287,2026-06-27,CUST-0210,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001288,2026-06-09,CUST-0205,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001289,2026-10-25,CUST-0361,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001290,2026-04-10,CUST-0034,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001291,2026-02-15,CUST-0361,Mechanical keyboard,Electronics,2,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001292,2025-12-26,CUST-0245,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001293,2026-08-15,CUST-0016,Phone case,Accessories,2,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001294,2026-04-04,CUST-0001,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001295,2026-05-15,CUST-0262,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Returned
+ORD-001296,2026-10-28,CUST-0004,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-001297,2026-04-22,CUST-0434,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001298,2026-09-30,CUST-0017,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-001299,2026-01-06,CUST-0059,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001300,2026-08-09,CUST-0031,Travel organizer,Accessories,1,49.9,22.45,11.0,Organic,Returned
+ORD-001301,2026-11-19,CUST-0206,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001302,2026-10-17,CUST-0227,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001303,2026-05-15,CUST-0051,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001304,2026-07-02,CUST-0024,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001305,2026-08-25,CUST-0042,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001306,2026-08-27,CUST-0001,Everyday backpack,Accessories,2,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001307,2026-09-07,CUST-0036,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Returned
+ORD-001308,2025-12-26,CUST-0009,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001309,2026-05-15,CUST-0003,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001310,2026-01-23,CUST-0319,Fast charger,Electronics,2,29.9,11.96,4.0,Organic,Delivered
+ORD-001311,2026-08-20,CUST-0099,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-001312,2026-02-16,CUST-0064,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Google Ads,Delivered
+ORD-001313,2026-08-11,CUST-0001,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001314,2026-09-30,CUST-0011,Fitness band,Fitness,2,49.9,22.46,5.5,Organic,Delivered
+ORD-001315,2026-04-19,CUST-0043,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001316,2025-12-24,CUST-0045,Everyday backpack,Accessories,2,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001317,2026-12-09,CUST-0013,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001318,2026-08-15,CUST-0010,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-001319,2025-12-20,CUST-0061,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001320,2026-04-22,CUST-0101,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-001321,2026-06-09,CUST-0040,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-001322,2026-06-01,CUST-0001,Fast charger,Electronics,2,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001323,2026-07-30,CUST-0001,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001324,2025-12-30,CUST-0098,Travel organizer,Accessories,1,49.9,22.45,11.0,Organic,Returned
+ORD-001325,2026-01-04,CUST-0189,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001326,2026-11-25,CUST-0035,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001327,2025-12-17,CUST-0090,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001328,2026-01-17,CUST-0026,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-001329,2026-08-30,CUST-0100,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-001330,2026-04-02,CUST-0023,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-001331,2026-04-11,CUST-0002,Desk lamp,Home,1,44.9,17.96,6.0,Organic,Delivered
+ORD-001332,2026-03-18,CUST-0058,Weekly planner,Stationery,2,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001333,2025-12-26,CUST-0032,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-001334,2026-04-25,CUST-0002,Sleep mask,Wellness,1,12.9,3.87,3.5,Meta Ads,Delivered
+ORD-001335,2026-11-06,CUST-0007,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001336,2026-09-02,CUST-0163,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001337,2026-03-13,CUST-0019,Fitness band,Fitness,2,49.9,22.46,5.5,Google Ads,Returned
+ORD-001338,2026-12-05,CUST-0044,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001339,2026-03-24,CUST-0304,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-001340,2026-07-01,CUST-0027,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001341,2026-04-25,CUST-0079,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001342,2026-08-04,CUST-0230,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001343,2026-10-01,CUST-0018,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-001344,2025-12-16,CUST-0006,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001345,2026-01-08,CUST-0007,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-001346,2026-02-24,CUST-0004,Insulated lunch bag,Accessories,1,24.9,9.96,4.0,Meta Ads,Delivered
+ORD-001347,2026-11-28,CUST-0008,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-001348,2026-09-23,CUST-0005,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-001349,2026-10-02,CUST-0001,Fitness band,Fitness,2,49.9,22.46,5.5,Organic,Delivered
+ORD-001350,2026-03-11,CUST-0006,Fitness band,Fitness,3,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001351,2026-07-20,CUST-0169,Phone case,Accessories,2,19.9,6.97,4.0,Organic,Delivered
+ORD-001352,2026-03-01,CUST-0443,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-001353,2026-04-14,CUST-0026,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001354,2026-05-24,CUST-0087,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001355,2026-02-07,CUST-0030,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001356,2026-07-26,CUST-0011,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001357,2026-11-01,CUST-0283,Mechanical keyboard,Electronics,3,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-001358,2026-03-29,CUST-0065,Fast charger,Electronics,2,29.9,11.96,4.0,Organic,Delivered
+ORD-001359,2026-05-11,CUST-0031,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001360,2026-05-01,CUST-0018,Desk lamp,Home,2,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-001361,2026-05-17,CUST-0184,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-001362,2026-05-12,CUST-0244,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001363,2026-10-03,CUST-0270,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001364,2026-11-12,CUST-0300,Insulated lunch bag,Accessories,2,24.9,9.96,4.0,Google Ads,Delivered
+ORD-001365,2026-01-22,CUST-0034,Premium cookware set,Home,2,59.9,29.95,18.0,Google Ads,Returned
+ORD-001366,2026-10-06,CUST-0089,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-001367,2026-07-14,CUST-0019,Phone case,Accessories,2,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001368,2026-12-02,CUST-0091,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001369,2026-01-24,CUST-0020,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001370,2026-04-08,CUST-0325,Everyday backpack,Accessories,2,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001371,2026-04-07,CUST-0001,Wireless mouse,Electronics,3,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001372,2026-03-01,CUST-0196,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001373,2026-10-15,CUST-0156,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001374,2026-02-21,CUST-0001,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001375,2026-09-23,CUST-0311,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Returned
+ORD-001376,2026-11-21,CUST-0127,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Returned
+ORD-001377,2026-01-28,CUST-0373,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001378,2026-07-07,CUST-0202,Weekly planner,Stationery,2,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001379,2025-12-28,CUST-0020,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001380,2026-10-06,CUST-0029,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001381,2026-09-23,CUST-0063,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-001382,2026-03-04,CUST-0011,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001383,2026-03-08,CUST-0077,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-001384,2026-10-17,CUST-0043,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-001385,2026-06-13,CUST-0061,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001386,2026-06-23,CUST-0435,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001387,2026-10-11,CUST-0196,Premium cookware set,Home,2,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001388,2026-10-10,CUST-0011,Premium cookware set,Home,3,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001389,2026-12-06,CUST-0209,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001390,2026-01-12,CUST-0001,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001391,2026-11-12,CUST-0004,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001392,2026-02-10,CUST-0003,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001393,2026-10-30,CUST-0008,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001394,2026-06-18,CUST-0017,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001395,2026-02-27,CUST-0184,Travel organizer,Accessories,1,49.9,22.45,11.0,Organic,Delivered
+ORD-001396,2026-09-08,CUST-0210,Phone case,Accessories,2,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001397,2026-10-26,CUST-0203,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Delivered
+ORD-001398,2025-12-23,CUST-0284,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001399,2026-06-17,CUST-0398,Premium cookware set,Home,3,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001400,2026-07-08,CUST-0073,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-001401,2025-12-20,CUST-0004,Wireless mouse,Electronics,1,34.9,13.96,4.5,Google Ads,Delivered
+ORD-001402,2026-06-01,CUST-0002,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Returned
+ORD-001403,2026-05-02,CUST-0022,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001404,2026-11-10,CUST-0431,Everyday backpack,Accessories,2,89.9,40.46,8.0,Organic,Delivered
+ORD-001405,2026-12-09,CUST-0376,Desk lamp,Home,3,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001406,2026-01-12,CUST-0003,Everyday backpack,Accessories,1,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-001407,2026-10-24,CUST-0038,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Organic,Delivered
+ORD-001408,2026-09-05,CUST-0006,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001409,2026-05-12,CUST-0438,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001410,2026-07-29,CUST-0174,Weekly planner,Stationery,1,14.9,4.47,3.5,Organic,Delivered
+ORD-001411,2026-01-08,CUST-0381,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001412,2026-04-27,CUST-0063,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001413,2026-10-08,CUST-0067,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Returned
+ORD-001414,2026-12-02,CUST-0265,Phone case,Accessories,3,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001415,2026-01-31,CUST-0152,Premium cookware set,Home,1,59.9,29.95,18.0,Organic,Delivered
+ORD-001416,2026-04-07,CUST-0141,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001417,2026-08-04,CUST-0142,Phone case,Accessories,1,19.9,6.97,4.0,Organic,Delivered
+ORD-001418,2026-11-29,CUST-0083,Premium cookware set,Home,3,59.9,29.95,18.0,Organic,Returned
+ORD-001419,2026-06-06,CUST-0004,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001420,2026-07-13,CUST-0007,Mechanical keyboard,Electronics,2,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-001421,2026-05-30,CUST-0047,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001422,2025-12-30,CUST-0150,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Google Ads,Delivered
+ORD-001423,2026-11-17,CUST-0092,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001424,2026-06-18,CUST-0414,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001425,2026-10-11,CUST-0002,Weekly planner,Stationery,2,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001426,2026-01-29,CUST-0194,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001427,2026-06-19,CUST-0028,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-001428,2026-11-02,CUST-0012,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001429,2026-12-05,CUST-0021,Desk lamp,Home,1,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-001430,2026-03-27,CUST-0139,Everyday backpack,Accessories,2,89.9,40.46,8.0,Meta Ads,Delivered
+ORD-001431,2026-07-06,CUST-0163,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001432,2026-10-25,CUST-0096,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001433,2026-01-08,CUST-0067,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-001434,2026-04-05,CUST-0031,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-001435,2026-08-28,CUST-0002,Skincare set,Beauty,1,64.9,22.72,5.5,Meta Ads,Delivered
+ORD-001436,2026-08-22,CUST-0446,Everyday backpack,Accessories,1,89.9,40.46,8.0,Organic,Delivered
+ORD-001437,2026-02-15,CUST-0177,Weekly planner,Stationery,1,14.9,4.47,3.5,Meta Ads,Delivered
+ORD-001438,2026-08-30,CUST-0240,Phone case,Accessories,1,19.9,6.97,4.0,Meta Ads,Delivered
+ORD-001439,2026-07-15,CUST-0259,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Delivered
+ORD-001440,2026-01-30,CUST-0009,Everyday backpack,Accessories,1,89.9,40.46,8.0,Google Ads,Delivered
+ORD-001441,2026-01-28,CUST-0086,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-001442,2026-04-20,CUST-0098,Travel organizer,Accessories,1,49.9,22.45,11.0,Google Ads,Delivered
+ORD-001443,2026-05-07,CUST-0246,Skincare set,Beauty,2,64.9,22.72,5.5,Google Ads,Delivered
+ORD-001444,2026-04-23,CUST-0002,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001445,2026-05-07,CUST-0156,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Organic,Delivered
+ORD-001446,2026-05-18,CUST-0345,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001447,2026-08-17,CUST-0006,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-001448,2026-07-10,CUST-0008,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001449,2026-11-27,CUST-0048,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001450,2026-07-26,CUST-0001,Yoga mat,Fitness,1,39.9,15.96,6.0,Meta Ads,Delivered
+ORD-001451,2026-04-11,CUST-0286,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Delivered
+ORD-001452,2026-07-16,CUST-0329,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Organic,Delivered
+ORD-001453,2026-01-13,CUST-0041,Desk lamp,Home,2,44.9,17.96,6.0,Meta Ads,Delivered
+ORD-001454,2026-08-17,CUST-0274,Skincare set,Beauty,1,64.9,22.72,5.5,Google Ads,Delivered
+ORD-001455,2026-02-21,CUST-0369,Phone case,Accessories,2,19.9,6.97,4.0,Organic,Delivered
+ORD-001456,2026-08-16,CUST-0014,Sleep mask,Wellness,1,12.9,3.87,3.5,Organic,Delivered
+ORD-001457,2026-05-30,CUST-0022,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Returned
+ORD-001458,2026-10-22,CUST-0372,Travel organizer,Accessories,1,49.9,22.45,11.0,Organic,Delivered
+ORD-001459,2026-02-17,CUST-0049,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Google Ads,Returned
+ORD-001460,2026-03-11,CUST-0165,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001461,2026-10-02,CUST-0405,Sleep mask,Wellness,1,12.9,3.87,3.5,Google Ads,Delivered
+ORD-001462,2026-02-08,CUST-0257,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001463,2026-01-06,CUST-0238,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Delivered
+ORD-001464,2026-06-13,CUST-0021,Fitness band,Fitness,2,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001465,2026-05-03,CUST-0081,Travel organizer,Accessories,1,49.9,22.45,11.0,Organic,Returned
+ORD-001466,2026-08-07,CUST-0037,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Returned
+ORD-001467,2026-09-24,CUST-0205,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Google Ads,Delivered
+ORD-001468,2026-05-21,CUST-0312,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001469,2026-04-08,CUST-0002,Yoga mat,Fitness,1,39.9,15.96,6.0,Google Ads,Delivered
+ORD-001470,2026-10-25,CUST-0275,Wireless mouse,Electronics,2,34.9,13.96,4.5,Google Ads,Delivered
+ORD-001471,2026-02-10,CUST-0070,Desk lamp,Home,1,44.9,17.96,6.0,Google Ads,Delivered
+ORD-001472,2026-11-19,CUST-0024,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Returned
+ORD-001473,2026-12-14,CUST-0050,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001474,2026-09-26,CUST-0022,Premium cookware set,Home,1,59.9,29.95,18.0,Google Ads,Returned
+ORD-001475,2026-10-10,CUST-0213,Fast charger,Electronics,2,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001476,2026-04-15,CUST-0233,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001477,2026-07-01,CUST-0007,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001478,2026-06-05,CUST-0043,Premium cookware set,Home,2,59.9,29.95,18.0,Organic,Returned
+ORD-001479,2026-03-05,CUST-0011,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001480,2026-09-05,CUST-0340,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-001481,2026-02-11,CUST-0001,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001482,2026-10-16,CUST-0032,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001483,2026-01-05,CUST-0217,Fitness band,Fitness,1,49.9,22.46,5.5,Meta Ads,Returned
+ORD-001484,2026-08-01,CUST-0009,Fitness band,Fitness,1,49.9,22.46,5.5,Google Ads,Delivered
+ORD-001485,2026-02-11,CUST-0004,Skincare set,Beauty,1,64.9,22.72,5.5,Organic,Delivered
+ORD-001486,2026-09-14,CUST-0183,Premium cookware set,Home,1,59.9,29.95,18.0,Meta Ads,Delivered
+ORD-001487,2026-02-02,CUST-0019,Wireless earbuds,Electronics,1,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001488,2026-11-02,CUST-0101,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Returned
+ORD-001489,2025-12-29,CUST-0024,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
+ORD-001490,2026-11-08,CUST-0045,Fast charger,Electronics,1,29.9,11.96,4.0,Meta Ads,Delivered
+ORD-001491,2026-06-17,CUST-0025,Travel organizer,Accessories,3,49.9,22.45,11.0,Organic,Delivered
+ORD-001492,2026-11-22,CUST-0409,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001493,2026-01-06,CUST-0035,Fitness band,Fitness,1,49.9,22.46,5.5,Organic,Delivered
+ORD-001494,2026-08-04,CUST-0091,Weekly planner,Stationery,1,14.9,4.47,3.5,Google Ads,Delivered
+ORD-001495,2026-10-31,CUST-0026,Phone case,Accessories,1,19.9,6.97,4.0,Google Ads,Returned
+ORD-001496,2026-11-23,CUST-0005,Premium cookware set,Home,3,59.9,29.95,18.0,Google Ads,Returned
+ORD-001497,2026-06-14,CUST-0417,Wireless earbuds,Electronics,2,69.9,27.96,5.5,Meta Ads,Delivered
+ORD-001498,2026-08-02,CUST-0309,Fast charger,Electronics,1,29.9,11.96,4.0,Google Ads,Delivered
+ORD-001499,2026-04-08,CUST-0006,Wireless mouse,Electronics,1,34.9,13.96,4.5,Meta Ads,Delivered
+ORD-001500,2026-05-04,CUST-0286,Mechanical keyboard,Electronics,1,54.9,24.71,6.5,Meta Ads,Delivered
