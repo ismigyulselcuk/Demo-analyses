@@ -18,6 +18,15 @@ python analytics.py
 Both scripts accept paths and data sizes through command-line options; run
 `python generate_data.py --help` or `python analytics.py --help` for details.
 
+Start the interactive dashboard locally after generating the sample CSV:
+
+```bash
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
+
+The dashboard opens in a browser and also accepts an uploaded order CSV.
+
 Profit treats delivered orders as revenue, subtracts product cost for every
 placed order, and subtracts shipping for delivered and returned orders. RFM
 frequency counts all placed orders, monetary value includes delivered revenue

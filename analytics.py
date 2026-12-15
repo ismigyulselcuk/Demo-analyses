@@ -5,7 +5,7 @@ from __future__ import annotations
 import argparse
 from datetime import date
 from pathlib import Path
-from typing import TypeAlias
+from typing import IO, TypeAlias
 
 import pandas as pd
 
@@ -27,7 +27,7 @@ NUMERIC_COLUMNS = ("quantity", "unit_price", "unit_cogs", "shipping_cost")
 AnalyticsTables: TypeAlias = dict[str, pd.DataFrame]
 
 
-def load_orders(path: str | Path) -> pd.DataFrame:
+def load_orders(path: str | Path | IO[bytes]) -> pd.DataFrame:
     """Read an order CSV and report schema or value problems explicitly."""
     orders = pd.read_csv(path)
     missing_columns = sorted(REQUIRED_COLUMNS - set(orders.columns))
